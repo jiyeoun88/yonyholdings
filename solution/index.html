@@ -330,6 +330,67 @@ main>section>.wrap{width:100%}
 .pfoot span{color:#d5dbe8}
 .px{position:absolute;top:12px;right:12px;z-index:2;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:18px;cursor:pointer;display:grid;place-items:center}
 @media (max-width:420px){.pbody{padding:20px 20px 14px}.pbody h3{font-size:20px}}
+
+/* popup v2 – light rolling header like reference */
+.pbox{width:420px;border-radius:30px}
+.px{display:none}
+.ptop{background:#eef0f5;color:var(--fg);padding:18px 0 18px}
+.ptop .ph{padding:0 22px;font-size:14px;font-weight:700;color:#6b7280}
+.ptop .ph i{font-weight:700}
+.ptop .ph i::before{display:none}
+.ptop .ph span{font-size:13px;font-weight:600;color:#9aa1b0}
+.marq{margin-top:14px;mask-image:none}
+.mtrack{gap:12px;animation-duration:30s}
+.rc{width:150px}
+.rcard{height:168px;border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.06);border:1px solid #e6e8ef;padding:11px 10px;font-size:7.5px}
+.rcard .rt{font-size:6.5px;color:#9aa1b0;font-weight:500}
+.rcard .rh{font-size:10px;font-weight:800;margin:2px 0 6px;padding-bottom:6px;border-bottom:1.5px solid #0d1530}
+.rcard .sub{display:flex;justify-content:space-between;font-size:7px;font-weight:700;margin-bottom:5px}
+.rcard .sub span{color:#9aa1b0;font-weight:500}
+.rc p{color:#2b3245;font-size:12.5px;margin-top:9px}
+.rows s::after{background:#c2c8d6}
+.rows .me{background:#0d1530}
+.rows .me s::after{background:#fff}
+.donut{background:conic-gradient(#4f6bff 0 64%,#e6e8ef 0);width:58px;height:58px}
+.donut b{width:44px;height:44px;font-size:17px;flex-direction:column;line-height:1}
+.donut b small{display:block;font-size:6px;color:#9aa1b0;font-weight:500}
+.mbars{display:grid;gap:4px;margin-top:2px}
+.mbars div{display:flex;align-items:center;gap:5px;font-weight:700;font-size:6.5px}
+.mbars div span{width:30px}
+.mbars s{flex:1;height:4px;border-radius:9px;background:#e6e8ef;position:relative;overflow:hidden;text-decoration:none}
+.mbars s::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:9px;background:linear-gradient(90deg,#6d3cf5,#22d3ee)}
+.mbars em{font-style:normal;width:12px;text-align:right}
+.fix{display:grid;gap:5px}
+.fix div{display:flex;gap:5px;align-items:flex-start;border:1px solid #eef0f5;border-radius:6px;padding:4px 5px}
+.fix b{flex:none;width:11px;height:11px;border-radius:50%;background:#0d1530;color:#fff;display:grid;place-items:center;font-size:6.5px}
+.fix span{flex:1;font-weight:700;font-size:6.8px;line-height:1.3}
+.fix span small{display:block;font-weight:500;color:#9aa1b0;font-size:5.8px}
+.fix i{flex:none;font-style:normal;font-size:5.8px;font-weight:800;border-radius:4px;padding:1px 3px;background:#ffe4e6;color:#e11d48}
+.fix i.m{background:#fef3c7;color:#b45309}
+.pbody{padding:22px 24px 18px}
+.pbadge{background:#eef0f5;color:#4b5263;font-size:13px;padding:6px 13px}
+.pbody h3{margin-top:14px;font-size:22.5px;line-height:1.38;letter-spacing:-.04em;color:#0d1530}
+.pbody p{font-size:15px;color:#6b7280;margin-top:10px}
+.pbody ul{display:none}
+.pcta{margin-top:22px;padding:17px;border-radius:18px;background:linear-gradient(90deg,#6d3cf5,#22b8e6);box-shadow:0 14px 30px rgba(109,60,245,.28)}
+.pfoot{color:#6b7280}
+
+/* popup v3 – match reference proportions */
+.pbox{width:380px;border-radius:26px}
+.ptop{padding:16px 0 14px}
+.ptop .ph{padding:0 20px;font-size:12.5px}
+.ptop .ph span{font-size:12px}
+.marq{margin-top:12px}
+.mtrack{gap:10px;animation-duration:36s}
+.rc{width:105px}
+.rcard{width:140px;height:184px;zoom:.75;border-radius:18px}
+.rc p{font-size:11.5px;margin-top:8px;font-weight:700}
+.pbody{padding:18px 20px 16px}
+.pbadge{font-size:12px;padding:5px 11px}
+.pbody h3{font-size:21px;margin-top:12px}
+.pbody p{font-size:13.5px;margin-top:8px}
+.pcta{margin-top:18px;padding:15px;font-size:15.5px;border-radius:16px}
+.pfoot{font-size:12.5px;margin-top:10px}
 </style>
 <script src="/kakao-alert.js" defer></script>
 </head>
@@ -571,32 +632,30 @@ main>section>.wrap{width:100%}
   <div class="pbox">
     <button class="px" type="button" data-close aria-label="닫기">×</button>
     <div class="ptop">
-      <div class="ph"><i>진단 보고서 미리보기</i><span>실제 보고서 구성 예시</span></div>
+      <div class="ph"><i>진단 보고서 예시</i><span>실제 보고서 구성</span></div>
       <div class="marq" aria-hidden="true"><div class="mtrack">
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">플레이스 순위</div><div class="rows">
-<div><b>1</b><em>○○피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>△△의원</em><s style="--w:80%"></s></div><div><b>3</b><em>□□피부과</em><s style="--w:71%"></s></div><div><b>4</b><em>◇◇클리닉</em><s style="--w:60%"></s></div><div class="me"><b>9</b><em>우리 병원</em><s style="--w:34%"></s></div></div></div><p>플레이스 순위</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">키워드별 노출</div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
-<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>피부과 야간</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">경쟁 병원 비교</div><div class="bars"><div style="--h:88%"></div><div style="--h:72%"></div><div class="me" style="--h:40%"></div><div style="--h:58%"></div></div><div class="bl"><span>A</span><span>B</span><span>우리</span><span>C</span></div></div><p>경쟁 병원 비교</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">검색 환경 점수</div><div class="donut"><b>72</b></div><div class="rows"><div><em>플레이스</em><s style="--w:68%"></s></div><div><em>블로그</em><s style="--w:80%"></s></div></div></div><p>검색 환경 점수</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">블로그·리뷰 현황</div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">개선 제안</div><div class="todo"><div>대표 키워드 재설정</div><div>플레이스 사진·소식</div><div>정보성 블로그 확대</div><div>FAQ 페이지 추가</div></div></div><p>개선 제안</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">플레이스 순위</div><div class="rows">
-<div><b>1</b><em>○○피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>△△의원</em><s style="--w:80%"></s></div><div><b>3</b><em>□□피부과</em><s style="--w:71%"></s></div><div><b>4</b><em>◇◇클리닉</em><s style="--w:60%"></s></div><div class="me"><b>9</b><em>우리 병원</em><s style="--w:34%"></s></div></div></div><p>플레이스 순위</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">키워드별 노출</div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
-<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>피부과 야간</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">경쟁 병원 비교</div><div class="bars"><div style="--h:88%"></div><div style="--h:72%"></div><div class="me" style="--h:40%"></div><div style="--h:58%"></div></div><div class="bl"><span>A</span><span>B</span><span>우리</span><span>C</span></div></div><p>경쟁 병원 비교</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">검색 환경 점수</div><div class="donut"><b>72</b></div><div class="rows"><div><em>플레이스</em><s style="--w:68%"></s></div><div><em>블로그</em><s style="--w:80%"></s></div></div></div><p>검색 환경 점수</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">블로그·리뷰 현황</div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
-<div class="rc"><div class="rcard"><div class="rt">진단 보고서 · 예시</div><div class="rh">개선 제안</div><div class="todo"><div>대표 키워드 재설정</div><div>플레이스 사진·소식</div><div>정보성 블로그 확대</div><div>FAQ 페이지 추가</div></div></div><p>개선 제안</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">경쟁 병원 순위<span>플레이스 · 강남역</span></div><div class="rows">
+<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B의원</em><s style="--w:82%"></s></div><div><b>3</b><em>C피부과</em><s style="--w:72%"></s></div><div><b>4</b><em>D클리닉</em><s style="--w:62%"></s></div><div><b>5</b><em>E피부과</em><s style="--w:52%"></s></div><div class="me"><b>9</b><em>○○피부과</em><s style="--w:30%"></s></div></div></div><p>경쟁 병원 순위</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">키워드별 노출<span>상위 10위 기준</span></div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
+<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>야간 진료</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>플레이스</span><s style="--w:58%"></s><em>58</em></div><div><span>블로그</span><s style="--w:72%"></s><em>72</em></div><div><span>홈페이지</span><s style="--w:46%"></s><em>46</em></div><div><span>리뷰</span><s style="--w:80%"></s><em>80</em></div></div></div><p>검색 환경 점수</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>대표 키워드 재설정<small>플레이스 정보 수정</small></span><i>높음</i></div><div><b>2</b><span>정보성 블로그 확대<small>진료 키워드 콘텐츠</small></span><i>높음</i></div><div><b>3</b><span>플레이스 사진·소식<small>주 1회 업데이트</small></span><i class="m">중간</i></div><div><b>4</b><span>FAQ 페이지 추가<small>홈페이지 보강</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">블로그·리뷰 현황<span>최근 3개월</span></div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">경쟁 병원 순위<span>플레이스 · 강남역</span></div><div class="rows">
+<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B의원</em><s style="--w:82%"></s></div><div><b>3</b><em>C피부과</em><s style="--w:72%"></s></div><div><b>4</b><em>D클리닉</em><s style="--w:62%"></s></div><div><b>5</b><em>E피부과</em><s style="--w:52%"></s></div><div class="me"><b>9</b><em>○○피부과</em><s style="--w:30%"></s></div></div></div><p>경쟁 병원 순위</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">키워드별 노출<span>상위 10위 기준</span></div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
+<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>야간 진료</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>플레이스</span><s style="--w:58%"></s><em>58</em></div><div><span>블로그</span><s style="--w:72%"></s><em>72</em></div><div><span>홈페이지</span><s style="--w:46%"></s><em>46</em></div><div><span>리뷰</span><s style="--w:80%"></s><em>80</em></div></div></div><p>검색 환경 점수</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>대표 키워드 재설정<small>플레이스 정보 수정</small></span><i>높음</i></div><div><b>2</b><span>정보성 블로그 확대<small>진료 키워드 콘텐츠</small></span><i>높음</i></div><div><b>3</b><span>플레이스 사진·소식<small>주 1회 업데이트</small></span><i class="m">중간</i></div><div><b>4</b><span>FAQ 페이지 추가<small>홈페이지 보강</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
+<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">블로그·리뷰 현황<span>최근 3개월</span></div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
       </div></div>
     </div>
     <div class="pbody">
       <span class="pbadge">무료 진단</span>
-      <h3 id="popTitle">우리 병원, 검색 첫 화면에<br><em>보이고 있을까요?</em></h3>
-      <p>플레이스 순위부터 키워드 노출, 경쟁 병원 비교까지 한 번에 진단해 드립니다.</p>
+      <h3 id="popTitle">우리 병원, 검색 첫 화면에 있을까요?</h3>
+      <p>플레이스 순위와 키워드 노출, 검색 환경 점수를<br>무료로 진단하여 드립니다.</p>
       <ul><li>플레이스 순위</li><li>키워드 노출</li><li>경쟁 병원 비교</li><li>개선 제안</li></ul>
-      <a class="btn pcta" href="#apply" data-close>무료 진단 신청하기 →</a>
+      <a class="btn pcta" href="#apply" data-close>무료 진단 신청하기</a>
       <div class="pfoot"><button type="button" data-today>오늘 하루 보지 않기</button><span>|</span><button type="button" data-close>닫기</button></div>
     </div>
   </div>
@@ -620,7 +679,7 @@ main>section>.wrap{width:100%}
     var KEY='yony_pop_solution_hide', today=new Date().toISOString().slice(0,10), hidden=null;
     try{hidden=localStorage.getItem(KEY)}catch(e){}
     function close(){pop.classList.remove('show');document.documentElement.style.overflow=''}
-    if(hidden!==today) setTimeout(function(){pop.classList.add('show');document.documentElement.style.overflow='hidden'},1200);
+    if(hidden!==today) setTimeout(function(){pop.classList.add('show');document.documentElement.style.overflow='hidden'},600);
     pop.addEventListener('click',function(e){ if(e.target===pop) close(); });
     pop.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
     pop.querySelector('[data-today]').addEventListener('click',function(){ try{localStorage.setItem(KEY,today)}catch(e){} close(); });
