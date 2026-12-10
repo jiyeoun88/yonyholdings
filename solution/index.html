@@ -218,6 +218,24 @@ footer a{color:#c6cfe6}
 .bar .m{background:linear-gradient(135deg,var(--blue),#18b5d6);color:#fff}
 @media (max-width:760px){.bar{display:grid}footer{padding-bottom:90px}}
 @media (max-width:640px){section{padding:84px 0}.hero{padding:120px 0 70px}.journey{padding:20px}.track div{font-size:11.5px}.track i{width:34px;height:34px}.track::before{top:16px}}
+
+/* full-screen hero + floating header */
+.top{padding-top:16px}
+.top .wrap{height:64px;max-width:1240px;background:rgba(10,20,48,.55);border:1px solid rgba(255,255,255,.1);border-radius:18px;backdrop-filter:blur(12px);padding:0 14px 0 22px}
+.top.on{background:transparent;box-shadow:none;backdrop-filter:none}
+.top.on .wrap{background:rgba(5,13,34,.9);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.nav{margin:0 auto}
+.nav+.btn{margin-left:0}
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 90px}
+.hero .wrap{width:100%;max-width:1240px}
+.hero h1{font-size:clamp(40px,6.2vw,78px)}
+.hero .sub{font-size:19px}
+.journey{padding:30px}
+.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.24em;color:#7f8db0;text-decoration:none}
+.scroll i{width:1.5px;height:34px;background:linear-gradient(var(--cyan),transparent);animation:sc 1.8s ease-in-out infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:860px){.top .wrap{padding:0 10px 0 16px}.nav+.btn{margin-left:auto}}
+@media (max-width:640px){.hero{min-height:auto;padding:118px 0 80px}.scroll{display:none}.top{padding-top:10px}.top .wrap{width:calc(100% - 20px);height:58px}}
 </style>
 <script src="/kakao-alert.js" defer></script>
 </head>
@@ -271,6 +289,7 @@ footer a{color:#c6cfe6}
       </div>
     </div>
   </div>
+  <a class="scroll" href="#solution">SCROLL<i></i></a>
 </section>
 
 <section id="solution">
