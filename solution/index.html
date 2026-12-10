@@ -391,6 +391,27 @@ main>section>.wrap{width:100%}
 .pbody p{font-size:13.5px;margin-top:8px}
 .pcta{margin-top:18px;padding:15px;font-size:15.5px;border-radius:16px}
 .pfoot{font-size:12.5px;margin-top:10px}
+
+/* popup v4 – AI diagnosis cards */
+.rcard .rt2{display:flex;justify-content:space-between;font-size:6.5px;color:#9aa1b0}
+.kpi{display:grid;gap:5px;margin-top:6px}
+.kpi div{display:flex;justify-content:space-between;align-items:baseline;background:#f4f4f7;border-radius:7px;padding:5px 7px}
+.kpi b{font-size:7.5px}
+.kpi strong{font-size:12px;font-weight:800}
+.kpi small{display:block;font-size:6px;color:#9aa1b0;text-align:right}
+.qa{width:100%;border-collapse:collapse;font-size:6.6px}
+.qa th{font-size:5.8px;color:#9aa1b0;font-weight:700;text-align:center;padding:0 0 3px}
+.qa th:first-child{text-align:left}
+.qa td{padding:2.5px 0;border-top:1px solid #f0f1f5;text-align:center}
+.qa td:first-child{text-align:left;font-weight:700;white-space:nowrap;max-width:46px;overflow:hidden}
+.qa i{display:inline-block;font-style:normal;font-size:5.4px;font-weight:800;border-radius:3px;padding:0 3px;color:#9aa1b0;background:#f2f3f6}
+.qa i.m{background:#e0f2fe;color:#0369a1}.qa i.r{background:#dcfce7;color:#15803d}
+.reg{display:flex;gap:4px;margin-top:6px;font-size:6.5px;font-weight:700}
+.reg span{background:#f4f4f7;border-radius:5px;padding:2px 5px}
+.miss{display:grid;gap:5px}
+.miss div{border:1px solid #eef0f5;border-radius:6px;padding:4px 6px;font-size:6.8px;font-weight:700;line-height:1.3}
+.miss b{color:#6d3cf5;margin-right:3px}
+.miss small{display:block;font-weight:500;color:#9aa1b0;font-size:5.8px;margin-top:1px}
 </style>
 <script src="/kakao-alert.js" defer></script>
 </head>
@@ -634,26 +655,38 @@ main>section>.wrap{width:100%}
     <div class="ptop">
       <div class="ph"><i>진단 보고서 예시</i><span>실제 보고서 구성</span></div>
       <div class="marq" aria-hidden="true"><div class="mtrack">
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">경쟁 병원 순위<span>플레이스 · 강남역</span></div><div class="rows">
-<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B의원</em><s style="--w:82%"></s></div><div><b>3</b><em>C피부과</em><s style="--w:72%"></s></div><div><b>4</b><em>D클리닉</em><s style="--w:62%"></s></div><div><b>5</b><em>E피부과</em><s style="--w:52%"></s></div><div class="me"><b>9</b><em>○○피부과</em><s style="--w:30%"></s></div></div></div><p>경쟁 병원 순위</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">키워드별 노출<span>상위 10위 기준</span></div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
-<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>야간 진료</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>플레이스</span><s style="--w:58%"></s><em>58</em></div><div><span>블로그</span><s style="--w:72%"></s><em>72</em></div><div><span>홈페이지</span><s style="--w:46%"></s><em>46</em></div><div><span>리뷰</span><s style="--w:80%"></s><em>80</em></div></div></div><p>검색 환경 점수</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>대표 키워드 재설정<small>플레이스 정보 수정</small></span><i>높음</i></div><div><b>2</b><span>정보성 블로그 확대<small>진료 키워드 콘텐츠</small></span><i>높음</i></div><div><b>3</b><span>플레이스 사진·소식<small>주 1회 업데이트</small></span><i class="m">중간</i></div><div><b>4</b><span>FAQ 페이지 추가<small>홈페이지 보강</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">블로그·리뷰 현황<span>최근 3개월</span></div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">경쟁 병원 순위<span>플레이스 · 강남역</span></div><div class="rows">
-<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B의원</em><s style="--w:82%"></s></div><div><b>3</b><em>C피부과</em><s style="--w:72%"></s></div><div><b>4</b><em>D클리닉</em><s style="--w:62%"></s></div><div><b>5</b><em>E피부과</em><s style="--w:52%"></s></div><div class="me"><b>9</b><em>○○피부과</em><s style="--w:30%"></s></div></div></div><p>경쟁 병원 순위</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">키워드별 노출<span>상위 10위 기준</span></div><div class="kw"><span></span><span>플</span><span>블</span><span>카</span>
-<em>강남 피부과</em><i class="h"></i><i></i><i class="o"></i><em>여드름 치료</em><i></i><i class="o"></i><i></i><em>리프팅 추천</em><i class="h"></i><i class="h"></i><i></i><em>기미 레이저</em><i></i><i></i><i class="o"></i><em>야간 진료</em><i class="o"></i><i></i><i class="h"></i></div></div><p>키워드별 노출</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>플레이스</span><s style="--w:58%"></s><em>58</em></div><div><span>블로그</span><s style="--w:72%"></s><em>72</em></div><div><span>홈페이지</span><s style="--w:46%"></s><em>46</em></div><div><span>리뷰</span><s style="--w:80%"></s><em>80</em></div></div></div><p>검색 환경 점수</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>대표 키워드 재설정<small>플레이스 정보 수정</small></span><i>높음</i></div><div><b>2</b><span>정보성 블로그 확대<small>진료 키워드 콘텐츠</small></span><i>높음</i></div><div><b>3</b><span>플레이스 사진·소식<small>주 1회 업데이트</small></span><i class="m">중간</i></div><div><b>4</b><span>FAQ 페이지 추가<small>홈페이지 보강</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
-<div class="rc"><div class="rcard"><div class="rt">마케팅 진단 보고서 예시</div><div class="rh">○○피부과의원</div><div class="sub">블로그·리뷰 현황<span>최근 3개월</span></div><div class="stat3"><div><b>128</b><small>방문자 리뷰</small></div><div><b>46</b><small>블로그 리뷰</small></div><div><b>12</b><small>월 발행</small></div><div><b>3.1%</b><small>저장 전환</small></div></div></div><p>블로그·리뷰 현황</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">진단 요약<span>질문 40개 기준</span></div><div class="kpi"><div><b>검색 환경 점수</b><span><strong>64</strong>/100</span></div><div><b>AI 답변 언급</b><span><strong>7.5%</strong><small>3 / 40 답변</small></span></div><div><b>AI 추천</b><span><strong>2.5%</strong><small>1 / 40 답변</small></span></div><div><b>홈페이지 인용</b><span><strong>0%</strong><small>0 / 40 답변</small></span></div></div></div><p>요약 지표</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><table class="qa"><tr><th>질문</th><th>GPT</th><th>Gemini</th><th>네이버</th><th>구글</th></tr>
+<tr><td>리프팅 잘하는 곳</td><td><i>없음</i></td><td><i>없음</i></td><td><i class="m">언급</i></td><td><i>없음</i></td></tr>
+<tr><td>울쎄라 가격</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>기미 레이저 추천</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i class="m">언급</i></td></tr>
+<tr><td>여드름 흉터</td><td><i>없음</i></td><td><i class="r">추천</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>보톡스 잘하는 곳</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>피부과 추천</td><td><i>없음</i></td><td><i class="m">언급</i></td><td><i>없음</i></td><td><i>없음</i></td></tr></table></div><p>질문별 AI 답변</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">경쟁사 순위<span>우리 7위 · 답변 40개</span></div><div class="rows">
+<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B피부과</em><s style="--w:84%"></s></div><div><b>3</b><em>C의원</em><s style="--w:76%"></s></div><div><b>4</b><em>D피부과</em><s style="--w:68%"></s></div><div><b>5</b><em>E의원</em><s style="--w:54%"></s></div><div><b>6</b><em>F피부과</em><s style="--w:38%"></s></div><div class="me"><b>7</b><em>○○피부과</em><s style="--w:24%"></s></div></div></div><p>경쟁사 순위</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>SEO</span><s style="--w:72%"></s><em>72</em></div><div><span>GEO</span><s style="--w:55%"></s><em>55</em></div><div><span>AI 크롤러</span><s style="--w:61%"></s><em>61</em></div></div><div class="reg"><span>네이버 O</span><span>구글·빙 X</span></div></div><p>검색 환경 점수</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>병원 정보 구조화<small>AI가 병원 정보를 읽게</small></span><i>높음</i></div><div><b>2</b><span>질문·답변(FAQ) 페이지<small>환자 질문에 답하는 페이지</small></span><i>높음</i></div><div><b>3</b><span>AI 크롤러 허용<small>GPTBot 등 접근 차단</small></span><i class="m">중간</i></div><div><b>4</b><span>구글·빙 검색 등록<small>등록되지 않음</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">병원 이름이 나오지 않은 질문<span>5개</span></div><div class="miss"><div><b>Q02</b>강남역 울쎄라 가격 괜찮은 곳<small>대신 언급: A피부과 · B피부과</small></div><div><b>Q05</b>강남 보톡스 잘하는 곳 추천<small>대신 언급: A피부과 · C의원</small></div><div><b>Q07</b>써마지 후기 좋은 피부과<small>대신 언급: B피부과 · D피부과</small></div></div></div><p>놓친 질문</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">진단 요약<span>질문 40개 기준</span></div><div class="kpi"><div><b>검색 환경 점수</b><span><strong>64</strong>/100</span></div><div><b>AI 답변 언급</b><span><strong>7.5%</strong><small>3 / 40 답변</small></span></div><div><b>AI 추천</b><span><strong>2.5%</strong><small>1 / 40 답변</small></span></div><div><b>홈페이지 인용</b><span><strong>0%</strong><small>0 / 40 답변</small></span></div></div></div><p>요약 지표</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><table class="qa"><tr><th>질문</th><th>GPT</th><th>Gemini</th><th>네이버</th><th>구글</th></tr>
+<tr><td>리프팅 잘하는 곳</td><td><i>없음</i></td><td><i>없음</i></td><td><i class="m">언급</i></td><td><i>없음</i></td></tr>
+<tr><td>울쎄라 가격</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>기미 레이저 추천</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i class="m">언급</i></td></tr>
+<tr><td>여드름 흉터</td><td><i>없음</i></td><td><i class="r">추천</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>보톡스 잘하는 곳</td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td><td><i>없음</i></td></tr>
+<tr><td>피부과 추천</td><td><i>없음</i></td><td><i class="m">언급</i></td><td><i>없음</i></td><td><i>없음</i></td></tr></table></div><p>질문별 AI 답변</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">경쟁사 순위<span>우리 7위 · 답변 40개</span></div><div class="rows">
+<div><b>1</b><em>A피부과</em><s style="--w:92%"></s></div><div><b>2</b><em>B피부과</em><s style="--w:84%"></s></div><div><b>3</b><em>C의원</em><s style="--w:76%"></s></div><div><b>4</b><em>D피부과</em><s style="--w:68%"></s></div><div><b>5</b><em>E의원</em><s style="--w:54%"></s></div><div><b>6</b><em>F피부과</em><s style="--w:38%"></s></div><div class="me"><b>7</b><em>○○피부과</em><s style="--w:24%"></s></div></div></div><p>경쟁사 순위</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="donut"><b>64<small>/100</small></b></div><div class="mbars"><div><span>SEO</span><s style="--w:72%"></s><em>72</em></div><div><span>GEO</span><s style="--w:55%"></s><em>55</em></div><div><span>AI 크롤러</span><s style="--w:61%"></s><em>61</em></div></div><div class="reg"><span>네이버 O</span><span>구글·빙 X</span></div></div><p>검색 환경 점수</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="fix"><div><b>1</b><span>병원 정보 구조화<small>AI가 병원 정보를 읽게</small></span><i>높음</i></div><div><b>2</b><span>질문·답변(FAQ) 페이지<small>환자 질문에 답하는 페이지</small></span><i>높음</i></div><div><b>3</b><span>AI 크롤러 허용<small>GPTBot 등 접근 차단</small></span><i class="m">중간</i></div><div><b>4</b><span>구글·빙 검색 등록<small>등록되지 않음</small></span><i class="m">중간</i></div></div></div><p>먼저 고칠 일</p></div>
+<div class="rc"><div class="rcard"><div class="rt2"><span>AI 검색 노출 진단 보고서</span><span>요니홀딩스</span></div><div class="rh">○○피부과의원</div><div class="sub">병원 이름이 나오지 않은 질문<span>5개</span></div><div class="miss"><div><b>Q02</b>강남역 울쎄라 가격 괜찮은 곳<small>대신 언급: A피부과 · B피부과</small></div><div><b>Q05</b>강남 보톡스 잘하는 곳 추천<small>대신 언급: A피부과 · C의원</small></div><div><b>Q07</b>써마지 후기 좋은 피부과<small>대신 언급: B피부과 · D피부과</small></div></div></div><p>놓친 질문</p></div>
       </div></div>
     </div>
     <div class="pbody">
       <span class="pbadge">무료 진단</span>
-      <h3 id="popTitle">우리 병원, 검색 첫 화면에 있을까요?</h3>
-      <p>플레이스 순위와 키워드 노출, 검색 환경 점수를<br>무료로 진단하여 드립니다.</p>
+      <h3 id="popTitle">우리 병원, AI가 추천하고 있을까요?</h3>
+      <p>AI 추천 현황과 홈페이지 SEO · GEO 점수를 무료로<br>진단하여 드립니다.</p>
       <ul><li>플레이스 순위</li><li>키워드 노출</li><li>경쟁 병원 비교</li><li>개선 제안</li></ul>
       <a class="btn pcta" href="#apply" data-close>무료 진단 신청하기</a>
       <div class="pfoot"><button type="button" data-today>오늘 하루 보지 않기</button><span>|</span><button type="button" data-close>닫기</button></div>
