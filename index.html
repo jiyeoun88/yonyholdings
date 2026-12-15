@@ -405,6 +405,11 @@ nav.menu a.cta{color:#13132a;background:#fff;font-weight:600;margin-left:8px}
 .more-t .plus{font-family:var(--display);font-size:40px;line-height:1;color:var(--accent)}
 .more-t b{font-size:18px}
 .more-t span:last-child{font-size:13.5px;color:var(--muted)}
+
+/* full-screen sections (each block fills one screen) */
+main>section{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center}
+main>section.hero{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px)}
+@media (max-width:900px),(max-height:620px){main>section,main>section.hero{min-height:0;display:block}}
 </style>
 
 <script src="/kakao-alert.js" defer></script>

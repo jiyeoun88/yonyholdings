@@ -269,6 +269,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .ref .desc{font-size:14px;color:var(--muted);line-height:1.55}
 .ref .dom{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
 .ref .dom i{font-style:normal;font-weight:700;color:var(--accent-ink);white-space:nowrap}
+
+/* full-screen sections (each block fills one screen) */
+main>section{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center}
+main>section.hero{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px)}
+@media (max-width:900px),(max-height:620px){main>section,main>section.hero{min-height:0;display:block}}
+
+@media (min-width:901px) and (min-height:621px){
+.ref-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.ref .body{padding:12px 14px 14px}.ref b{font-size:15.5px}.ref .desc{font-size:13px}
+.cases{padding:56px 0}
+.apply{padding:56px 0}
+}
 </style>
 <script src="/kakao-alert.js" defer></script>
 </head>
@@ -470,7 +482,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </label>
         <label>기존 홈페이지 주소 (선택)<input name="url" maxlength="120" placeholder="예) www.yony.co.kr"></label>
       </div>
-      <label>요청사항 (선택)<textarea name="memo" rows="3" maxlength="2000" placeholder="예) 회사소개서는 있어요. 병원 소개와 예약 문의가 되는 홈페이지가 필요해요"></textarea></label>
+      <label>요청사항 (선택)<textarea name="memo" rows="2" maxlength="2000" placeholder="예) 회사소개서는 있어요. 병원 소개와 예약 문의가 되는 홈페이지가 필요해요"></textarea></label>
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
       <label class="agree"><input type="checkbox" name="agree" required><span>상담을 위한 <a href="/privacy.html" target="_blank">개인정보 수집·이용</a>에 동의합니다. (필수)</span></label>
       <button class="btn pri" type="submit">제작 문의 보내기</button>

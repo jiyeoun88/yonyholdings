@@ -321,6 +321,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hub .lvls span{font-size:12px;font-weight:600;background:var(--bg2);border-radius:999px;padding:3px 10px}
 .hub i{margin-top:18px;font-style:normal;font-weight:700;color:var(--accent-ink)}
 .pain::before{content:none}
+
+/* full-screen sections (each block fills one screen) */
+main>section{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center}
+main>section.hero{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px)}
+@media (max-width:900px),(max-height:620px){main>section,main>section.hero{min-height:0;display:block}}
+.hub-grid{margin-top:0}
 </style>
 <script src="/kakao-alert.js" defer></script>
 </head>
