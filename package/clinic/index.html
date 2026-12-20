@@ -93,6 +93,8 @@ section{padding:72px 0}
 .center .lede{max-width:40em;margin-left:auto;margin-right:auto}
 
 /* threads reference marquee */
+.thref.dsref{background:#fff}
+.dstrack{animation-direction:reverse;animation-duration:45s}
 .thbig{color:var(--accent)}
 .thstats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
 .thstats span{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 22px;font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;align-items:center;min-width:150px}
@@ -392,7 +394,7 @@ html{scroll-padding-top:60px}
 <div class="pain rv"><div>추천 글에 다른 병원 이름만 보여요<small>"○○역 피부과 추천" 같은 글 댓글에 우리 병원은 언급되지 않아요</small><span class="fix">→ 타겟 키워드 댓글</span></div></div>
 <div class="pain rv"><div>지역 카페에서 우리 병원 얘기가 없어요<small>맘카페·동네 카페에 병원 추천 글이 올라와도 우리 이름은 빠져 있어요</small><span class="fix">→ 카페 바이럴</span></div></div>
 <div class="pain rv"><div>새로 뜨는 SNS는 엄두가 안 나요<small>스레드처럼 요즘 사람들이 모이는 곳은 어디서부터 해야 할지 모르겠어요</small><span class="fix">→ 스레드 운영</span></div></div>
-<div class="pain rv"><div>홍보물 하나 만들 때마다 돈이 들어요<small>이벤트 배너·안내문 디자인을 매번 따로 맡기기 부담돼요</small><span class="fix">→ 디자인 무제한</span></div></div>
+<div class="pain rv"><div>홍보물 하나 만들 때마다 돈이 들어요<small>이벤트 배너·안내문 디자인을 매번 따로 맡기기 부담돼요</small><span class="fix">→ AI 디자인 무제한</span></div></div>
 <div class="pain rv"><div>의료광고 규정이 걱정돼요<small>후기·효과 표현 하나에도 문제가 될까 조심스러워요</small><span class="fix">→ 의료광고 기준 검수</span></div></div>
     </div>
     <p class="turn rv">병원 마케팅은 <b>많이 하는 것보다</b><br><b>꾸준히, 올바르게</b> 하는 것이 중요합니다.</p>
@@ -410,19 +412,19 @@ html{scroll-padding-top:60px}
       <div class="tier rv">
         <span class="lv">STEP 1</span><h3>스타터</h3><p class="for">개원 초기, 온라인 기본기를 갖추고 싶은 병원</p>
         <p class="price">월 55만 원<small>VAT 별도</small></p>
-        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>디자인 무제한 (기본 포함)</li><li>스레드 원글 3건 + 댓글·대댓글 포함 20개</li></ul>
+        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>AI 디자인 무제한 (기본 포함)</li><li>스레드 원글 3건 + 댓글·대댓글 포함 20개</li></ul>
         <a class="btn pri" href="#apply" data-tier="스타터">스타터 상담받기 →</a>
       </div>
 <div class="tier rv best">
         <span class="lv">STEP 2</span><h3>그로스</h3><p class="for">신규 환자 유입을 본격적으로 늘리고 싶은 병원</p>
         <p class="price">월 77만 원<small>VAT 별도</small></p>
-        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>디자인 무제한 (기본 포함)</li><li class="plus">카페 바이럴 10건</li><li class="plus">스레드 원글 5건 + 댓글·대댓글 포함 30개</li></ul>
+        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>AI 디자인 무제한 (기본 포함)</li><li class="plus">카페 바이럴 10건</li><li class="plus">스레드 원글 5건 + 댓글·대댓글 포함 30개</li></ul>
         <a class="btn pri" href="#apply" data-tier="그로스">그로스 상담받기 →</a>
       </div>
 <div class="tier rv">
         <span class="lv">STEP 3</span><h3>프리미엄</h3><p class="for">채널 전체를 맡기고 싶은 병원</p>
         <p class="price">월 99만 원<small>VAT 별도</small></p>
-        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>디자인 무제한 (기본 포함)</li><li class="plus">카페 바이럴 20건</li><li>스레드 원글 5건 + 댓글·대댓글 포함 30개</li><li class="plus">타겟 키워드 게시글 댓글 10건 (일반인 계정)</li></ul>
+        <ul><li>플레이스 점검</li><li>키워드 진단</li><li>AI 디자인 무제한 (기본 포함)</li><li class="plus">카페 바이럴 20건</li><li>스레드 원글 5건 + 댓글·대댓글 포함 30개</li><li class="plus">타겟 키워드 게시글 댓글 10건 (일반인 계정)</li></ul>
         <a class="btn pri" href="#apply" data-tier="프리미엄">프리미엄 상담받기 →</a>
       </div>
     </div>
@@ -442,6 +444,20 @@ html{scroll-padding-top:60px}
   <div class="thmq" aria-label="스레드 반응 사례"><div class="thtrack"><figure class="thc"><img src="/img/threads/th01.jpg?v=3" width="477" height="640" alt="스레드 바이럴 반응 사례 1" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th02.jpg?v=3" width="501" height="640" alt="스레드 바이럴 반응 사례 2" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th03.jpg?v=3" width="566" height="437" alt="스레드 바이럴 반응 사례 3" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th04.jpg?v=3" width="831" height="640" alt="스레드 바이럴 반응 사례 4" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th05.jpg?v=3" width="514" height="640" alt="스레드 바이럴 반응 사례 5" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th06.jpg?v=3" width="508" height="640" alt="스레드 바이럴 반응 사례 6" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th07.jpg?v=3" width="618" height="640" alt="스레드 바이럴 반응 사례 7" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th08.jpg?v=3" width="1006" height="640" alt="스레드 바이럴 반응 사례 8" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th09.jpg?v=3" width="672" height="640" alt="스레드 바이럴 반응 사례 9" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th10.jpg?v=3" width="571" height="640" alt="스레드 바이럴 반응 사례 10" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th11.jpg?v=3" width="451" height="640" alt="스레드 바이럴 반응 사례 11" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th12.jpg?v=3" width="837" height="640" alt="스레드 바이럴 반응 사례 12" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th13.jpg?v=3" width="576" height="640" alt="스레드 바이럴 반응 사례 13" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th01.jpg?v=3" width="477" height="640" alt="스레드 바이럴 반응 사례 1" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th02.jpg?v=3" width="501" height="640" alt="스레드 바이럴 반응 사례 2" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th03.jpg?v=3" width="566" height="437" alt="스레드 바이럴 반응 사례 3" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th04.jpg?v=3" width="831" height="640" alt="스레드 바이럴 반응 사례 4" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th05.jpg?v=3" width="514" height="640" alt="스레드 바이럴 반응 사례 5" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th06.jpg?v=3" width="508" height="640" alt="스레드 바이럴 반응 사례 6" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th07.jpg?v=3" width="618" height="640" alt="스레드 바이럴 반응 사례 7" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th08.jpg?v=3" width="1006" height="640" alt="스레드 바이럴 반응 사례 8" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th09.jpg?v=3" width="672" height="640" alt="스레드 바이럴 반응 사례 9" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th10.jpg?v=3" width="571" height="640" alt="스레드 바이럴 반응 사례 10" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th11.jpg?v=3" width="451" height="640" alt="스레드 바이럴 반응 사례 11" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th12.jpg?v=3" width="837" height="640" alt="스레드 바이럴 반응 사례 12" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th13.jpg?v=3" width="576" height="640" alt="스레드 바이럴 반응 사례 13" loading="lazy" aria-hidden="true"></figure></div></div>
   <div class="wrap"><p class="note">※ 계정 아이디와 본문 내용은 개인정보 보호를 위해 모자이크 처리했습니다.</p></div>
 </section>
+
+<section class="thref dsref" id="design">
+  <div class="wrap">
+    <div class="center rv">
+      <p class="kicker">Design Reference</p>
+      <h2 class="h2">디자인 무제한,<br><span class="thbig">AI</span>로 빠르게 만들어 드립니다</h2>
+      <p class="lede">이벤트 배너 · 카드뉴스 · 카카오채널 이미지 · 매장 POP까지<br>AI로 제작해 횟수 제한 없이, 필요할 때마다 바로 만들어 드립니다.</p>
+      <div class="thstats"><span><b>무제한</b>디자인 요청 횟수</span><span><b>AI 제작</b>빠른 시안 · 수정</span><span><b>월별</b>시즌 이벤트 대응</span></div>
+    </div>
+  </div>
+  <div class="thmq" aria-label="디자인 레퍼런스"><div class="thtrack dstrack"><figure class="thc dsc"><img src="/img/design/gd01.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 1" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd02.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 2" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd03.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 3" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd04.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 4" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd05.jpg?v=1" width="452" height="640" alt="AI 디자인 이벤트 시안 5" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd06.jpg?v=1" width="452" height="640" alt="AI 디자인 이벤트 시안 6" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd07.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 7" loading="lazy"></figure><figure class="thc dsc"><img src="/img/design/gd01.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 1" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd02.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 2" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd03.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 3" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd04.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 4" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd05.jpg?v=1" width="452" height="640" alt="AI 디자인 이벤트 시안 5" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd06.jpg?v=1" width="452" height="640" alt="AI 디자인 이벤트 시안 6" loading="lazy" aria-hidden="true"></figure><figure class="thc dsc"><img src="/img/design/gd07.jpg?v=1" width="512" height="640" alt="AI 디자인 이벤트 시안 7" loading="lazy" aria-hidden="true"></figure></div></div>
+  <div class="wrap"><p class="note">※ 실제 병원 이벤트 디자인 예시이며, 병원명은 모자이크 처리했습니다.</p></div>
+</section>
+
 
 
 <section class="steps">
