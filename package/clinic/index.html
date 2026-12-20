@@ -92,6 +92,17 @@ section{padding:72px 0}
 .center{text-align:center}
 .center .lede{max-width:40em;margin-left:auto;margin-right:auto}
 
+/* threads reference marquee */
+.thref{background:var(--bg2);overflow:hidden}
+.thref .note{margin-top:18px}
+.thmq{margin-top:36px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.thtrack{display:flex;gap:18px;width:max-content;animation:thmove 70s linear infinite}
+.thmq:hover .thtrack{animation-play-state:paused}
+.thc{margin:0;flex:none;height:340px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 12px 30px rgba(20,20,60,.08)}
+.thc img{height:100%;width:auto;display:block}
+@keyframes thmove{to{transform:translateX(-50%)}}
+@media (max-width:700px){.thc{height:250px}.thtrack{gap:12px}}
+@media (prefers-reduced-motion:reduce){.thtrack{animation-duration:200s}}
 /* pains */
 .pain .fix{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--accent-ink);background:rgba(124,71,245,.08);border-radius:999px;padding:3px 10px}
 .pains{background:var(--bg2)}
@@ -413,6 +424,19 @@ html{scroll-padding-top:60px}
     <p class="note">※ 모든 금액은 부가세 별도 금액입니다.<br>※ 스레드·카페 바이럴 1건 기준 = 게시글 1건 + 댓글 1개 + 대댓글 1개</p>
   </div>
 </section>
+
+<section class="thref" id="threads">
+  <div class="wrap">
+    <div class="center rv">
+      <p class="kicker">Threads Reference</p>
+      <h2 class="h2">숫자로 보여드리는<br>스레드 반응</h2>
+      <p class="lede">잘 만든 스레드 한 편이 만들어 낸 실제 반응입니다.<br>좋아요 · 댓글 · 리포스트 · 공유 수를 확인해 보세요.</p>
+    </div>
+  </div>
+  <div class="thmq" aria-label="스레드 반응 사례"><div class="thtrack"><figure class="thc"><img src="/img/threads/th01.jpg" width="477" height="640" alt="스레드 바이럴 반응 사례 1" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th02.jpg" width="501" height="640" alt="스레드 바이럴 반응 사례 2" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th03.jpg" width="566" height="437" alt="스레드 바이럴 반응 사례 3" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th04.jpg" width="831" height="640" alt="스레드 바이럴 반응 사례 4" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th05.jpg" width="514" height="640" alt="스레드 바이럴 반응 사례 5" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th06.jpg" width="508" height="640" alt="스레드 바이럴 반응 사례 6" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th07.jpg" width="618" height="640" alt="스레드 바이럴 반응 사례 7" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th08.jpg" width="1006" height="640" alt="스레드 바이럴 반응 사례 8" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th09.jpg" width="672" height="640" alt="스레드 바이럴 반응 사례 9" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th10.jpg" width="571" height="640" alt="스레드 바이럴 반응 사례 10" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th11.jpg" width="451" height="640" alt="스레드 바이럴 반응 사례 11" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th12.jpg" width="837" height="640" alt="스레드 바이럴 반응 사례 12" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th13.jpg" width="576" height="640" alt="스레드 바이럴 반응 사례 13" loading="lazy"></figure><figure class="thc"><img src="/img/threads/th01.jpg" width="477" height="640" alt="스레드 바이럴 반응 사례 1" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th02.jpg" width="501" height="640" alt="스레드 바이럴 반응 사례 2" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th03.jpg" width="566" height="437" alt="스레드 바이럴 반응 사례 3" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th04.jpg" width="831" height="640" alt="스레드 바이럴 반응 사례 4" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th05.jpg" width="514" height="640" alt="스레드 바이럴 반응 사례 5" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th06.jpg" width="508" height="640" alt="스레드 바이럴 반응 사례 6" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th07.jpg" width="618" height="640" alt="스레드 바이럴 반응 사례 7" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th08.jpg" width="1006" height="640" alt="스레드 바이럴 반응 사례 8" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th09.jpg" width="672" height="640" alt="스레드 바이럴 반응 사례 9" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th10.jpg" width="571" height="640" alt="스레드 바이럴 반응 사례 10" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th11.jpg" width="451" height="640" alt="스레드 바이럴 반응 사례 11" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th12.jpg" width="837" height="640" alt="스레드 바이럴 반응 사례 12" loading="lazy" aria-hidden="true"></figure><figure class="thc"><img src="/img/threads/th13.jpg" width="576" height="640" alt="스레드 바이럴 반응 사례 13" loading="lazy" aria-hidden="true"></figure></div></div>
+  <div class="wrap"><p class="note">※ 계정 아이디와 본문 내용은 개인정보 보호를 위해 모자이크 처리했습니다.</p></div>
+</section>
+
 
 <section class="steps">
   <div class="wrap">
