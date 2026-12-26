@@ -537,7 +537,7 @@ html{scroll-padding-top:60px}
     var kind=[].slice.call(f.querySelectorAll('[name=kind]:checked')).map(function(x){return x.value}).join(', ')||'-';
     var btn=f.querySelector('button'); btn.disabled=true; btn.textContent='보내는 중…';
     fetch(MAILTO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(alertAnd({
-      _subject:'[홈페이지 제작 문의] '+biz, _template:'table', _captcha:'false', _cc:'jee_en_@naver.com',
+      _subject:'[홈페이지 제작 문의] '+biz, _template:'table', _captcha:'false', _cc:'jee_en_@naver.com,Easifyon@gmail.com',
       '접수 경로':'랜딩페이지(/web) 홈페이지 제작 문의','회사·상호명':biz,'업종':E.industry.value.trim()||'-','담당자':E.person.value.trim()||'-','연락처':c,'제작 종류':kind,'희망 오픈 시기':E.when.value,'기존 홈페이지':E.url.value.trim()||'-','요청사항':E.memo.value.trim()||'-',
       '접수 시각':new Date().toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})
     }))}).then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false'){console.warn('[문의 전송]',r.status,j);throw new Error('fail')}})})
