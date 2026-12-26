@@ -551,7 +551,7 @@ html{scroll-padding-top:60px}
     var t=f.querySelector('[name=tier]:checked'); t=t?t.value:'-';
     var btn=f.querySelector('button'); btn.disabled=true; btn.textContent='보내는 중…';
     fetch(MAILTO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(alertAnd({
-      _subject:'[패키지 문의·매장 체험단] '+biz+' ('+t+')', _template:'table', _captcha:'false', _cc:'jee_en_@naver.com',
+      _subject:'[패키지 문의·매장 체험단] '+biz+' ('+t+')', _template:'table', _captcha:'false', _cc:'jee_en_@naver.com,Easifyon@gmail.com',
       '접수 경로':'패키지(/package/store) 매장 체험단','회사·상호명':biz,'업종':E.industry.value.trim()||'-','담당자':E.person.value.trim()||'-','연락처':c,'관심 단계':t,'요청사항':E.memo.value.trim()||'-',
       '접수 시각':new Date().toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})
     }))}).then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false'){throw new Error('fail')}})})
